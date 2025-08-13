@@ -1,0 +1,112 @@
+{
+  "HtmlFiles/fixedColumns-All_Tables.html": {
+    "file": "assets/fixedColumns-All_Tables-Cy27cfIH.js",
+    "name": "fixedColumns-All_Tables",
+    "src": "HtmlFiles/fixedColumns-All_Tables.html",
+    "isEntry": true,
+    "imports": [
+      "_EntryFile-BtNJc24t.js"
+    ],
+    "assets": [
+      "assets/favicon-DcIgDO7J.png",
+      "assets/apple-touch-icon-Ou6JeAuw.png"
+    ]
+  },
+  "HtmlFiles/fixedColumns-Data_Tables.html": {
+    "file": "assets/fixedColumns-Data_Tables-DGTi9ymK.js",
+    "name": "fixedColumns-Data_Tables",
+    "src": "HtmlFiles/fixedColumns-Data_Tables.html",
+    "isEntry": true,
+    "imports": [
+      "_EntryFile-BtNJc24t.js"
+    ],
+    "assets": [
+      "assets/favicon-DcIgDO7J.png",
+      "assets/apple-touch-icon-Ou6JeAuw.png"
+    ]
+  },
+  "HtmlFiles/fixedColumns-SimpTot.html": {
+    "file": "assets/fixedColumns-SimpTot-BqChLz_p.js",
+    "name": "fixedColumns-SimpTot",
+    "src": "HtmlFiles/fixedColumns-SimpTot.html",
+    "isEntry": true,
+    "imports": [
+      "_EntryFile-BtNJc24t.js"
+    ],
+    "assets": [
+      "assets/favicon-DcIgDO7J.png",
+      "assets/apple-touch-icon-Ou6JeAuw.png"
+    ]
+  },
+  "HtmlFiles/fixedColumns-SimpTotPage.html": {
+    "file": "assets/fixedColumns-SimpTotPage-uXzlL5-f.js",
+    "name": "fixedColumns-SimpTotPage",
+    "src": "HtmlFiles/fixedColumns-SimpTotPage.html",
+    "isEntry": true,
+    "imports": [
+      "_EntryFile-BtNJc24t.js"
+    ],
+    "assets": [
+      "assets/favicon-DcIgDO7J.png",
+      "assets/apple-touch-icon-Ou6JeAuw.png"
+    ]
+  },
+  "HtmlFiles/fixedColumns-SimpTotPageCus.html": {
+    "file": "assets/fixedColumns-SimpTotPageCus-Dp4gUiPh.js",
+    "name": "fixedColumns-SimpTotPageCus",
+    "src": "HtmlFiles/fixedColumns-SimpTotPageCus.html",
+    "isEntry": true,
+    "imports": [
+      "_EntryFile-BtNJc24t.js"
+    ],
+    "assets": [
+      "assets/favicon-DcIgDO7J.png",
+      "assets/apple-touch-icon-Ou6JeAuw.png"
+    ]
+  },
+  "HtmlFiles/fixedColumns-SimplePageCus.html": {
+    "file": "assets/fixedColumns-SimplePageCus-Cf51Ok9H.js",
+    "name": "fixedColumns-SimplePageCus",
+    "src": "HtmlFiles/fixedColumns-SimplePageCus.html",
+    "isEntry": true,
+    "imports": [
+      "_EntryFile-BtNJc24t.js"
+    ],
+    "assets": [
+      "assets/favicon-DcIgDO7J.png",
+      "assets/apple-touch-icon-Ou6JeAuw.png"
+    ]
+  },
+  "HtmlFiles/index.html": {
+    "file": "assets/index-BVfEmKcW.js",
+    "name": "index",
+    "src": "HtmlFiles/index.html",
+    "isEntry": true,
+    "imports": [
+      "_EntryFile-BtNJc24t.js"
+    ],
+    "assets": [
+      "assets/favicon-DcIgDO7J.png",
+      "assets/apple-touch-icon-Ou6JeAuw.png"
+    ]
+  },
+  "_EntryFile-!~{008}~.js": {
+    "file": "assets/EntryFile-CkM8oOZw.css",
+    "src": "_EntryFile-!~{008}~.js"
+  },
+  "_EntryFile-BtNJc24t.js": {
+    "file": "assets/EntryFile-BtNJc24t.js",
+    "name": "EntryFile",
+    "css": [
+      "assets/EntryFile-CkM8oOZw.css"
+    ]
+  },
+  "assets/static/NiceAdmin/img/apple-touch-icon.png": {
+    "file": "assets/apple-touch-icon-Ou6JeAuw.png",
+    "src": "assets/static/NiceAdmin/img/apple-touch-icon.png"
+  },
+  "assets/static/NiceAdmin/img/favicon.png": {
+    "file": "assets/favicon-DcIgDO7J.png",
+    "src": "assets/static/NiceAdmin/img/favicon.png"
+  }
+}

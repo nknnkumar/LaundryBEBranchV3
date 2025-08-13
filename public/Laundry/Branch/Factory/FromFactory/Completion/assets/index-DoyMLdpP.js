@@ -1,0 +1,1 @@
+import{S as n}from"./EntryFile-BphKqlzn.js";import"./EntryFile-DmQjRTjj.js";let t=()=>{let a=document.getElementById("BranchNameId");const c=localStorage.getItem("BranchName").replace("BranOrders","");a!==null&&(a.innerHTML=c)};const r=async()=>{t()},o=()=>{n({inSuccessFunc:r})&&(l(),r())},l=()=>{document.querySelector(".revenue-card").querySelector("h6").innerHTML="16"};o();

@@ -1,0 +1,1 @@
+import{S as e}from"./EntryFile-zenIoI51.js";let t=()=>{let a=document.getElementById("BranchNameId");const n=localStorage.getItem("BranchName").replace("BranOrders","");a!==null&&(a.innerHTML=n)};const c=async()=>{t()},l=()=>{e({inSuccessFunc:c})&&c()};l();

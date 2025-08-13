@@ -1,0 +1,195 @@
+{
+  "HtmlFiles/AddOnsShowAll.html": {
+    "file": "assets/AddOnsShowAll-C0VW1USj.js",
+    "name": "AddOnsShowAll",
+    "src": "HtmlFiles/AddOnsShowAll.html",
+    "isEntry": true,
+    "imports": [
+      "_EntryFile-Bm_2DNMk.js"
+    ],
+    "assets": [
+      "assets/favicon-DcIgDO7J.png",
+      "assets/apple-touch-icon-Ou6JeAuw.png",
+      "assets/messages-1-Bywg8v70.jpg",
+      "assets/messages-2-udbIl-5X.jpg",
+      "assets/messages-3-DCvceO-X.jpg",
+      "assets/profile-img-otNBDq-f.jpg"
+    ]
+  },
+  "HtmlFiles/CustomersBranchWise.html": {
+    "file": "assets/CustomersBranchWise-UVZHJ0jY.js",
+    "name": "CustomersBranchWise",
+    "src": "HtmlFiles/CustomersBranchWise.html",
+    "isEntry": true,
+    "imports": [
+      "_EntryFile-Bm_2DNMk.js"
+    ],
+    "assets": [
+      "assets/favicon-DcIgDO7J.png",
+      "assets/apple-touch-icon-Ou6JeAuw.png",
+      "assets/messages-1-Bywg8v70.jpg",
+      "assets/messages-2-udbIl-5X.jpg",
+      "assets/messages-3-DCvceO-X.jpg",
+      "assets/profile-img-otNBDq-f.jpg"
+    ]
+  },
+  "HtmlFiles/CustomersCreate.html": {
+    "file": "assets/CustomersCreate-CIv9kdLX.js",
+    "name": "CustomersCreate",
+    "src": "HtmlFiles/CustomersCreate.html",
+    "isEntry": true,
+    "imports": [
+      "_EntryFile-Bm_2DNMk.js"
+    ],
+    "assets": [
+      "assets/favicon-DcIgDO7J.png",
+      "assets/apple-touch-icon-Ou6JeAuw.png",
+      "assets/messages-1-Bywg8v70.jpg",
+      "assets/messages-2-udbIl-5X.jpg",
+      "assets/messages-3-DCvceO-X.jpg",
+      "assets/profile-img-otNBDq-f.jpg"
+    ]
+  },
+  "HtmlFiles/CustomersCreateNew.html": {
+    "file": "assets/CustomersCreateNew--2p6o1qp.js",
+    "name": "CustomersCreateNew",
+    "src": "HtmlFiles/CustomersCreateNew.html",
+    "isEntry": true,
+    "imports": [
+      "_EntryFile-Bm_2DNMk.js"
+    ],
+    "assets": [
+      "assets/favicon-DcIgDO7J.png",
+      "assets/apple-touch-icon-Ou6JeAuw.png",
+      "assets/messages-1-Bywg8v70.jpg",
+      "assets/messages-2-udbIl-5X.jpg",
+      "assets/messages-3-DCvceO-X.jpg",
+      "assets/profile-img-otNBDq-f.jpg"
+    ]
+  },
+  "HtmlFiles/CustomersShowAll.html": {
+    "file": "assets/CustomersShowAll-CBl8-xRp.js",
+    "name": "CustomersShowAll",
+    "src": "HtmlFiles/CustomersShowAll.html",
+    "isEntry": true,
+    "imports": [
+      "_EntryFile-Bm_2DNMk.js"
+    ],
+    "assets": [
+      "assets/favicon-DcIgDO7J.png",
+      "assets/apple-touch-icon-Ou6JeAuw.png",
+      "assets/messages-1-Bywg8v70.jpg",
+      "assets/messages-2-udbIl-5X.jpg",
+      "assets/messages-3-DCvceO-X.jpg",
+      "assets/profile-img-otNBDq-f.jpg"
+    ]
+  },
+  "HtmlFiles/ItemsCategoryFilter.html": {
+    "file": "assets/ItemsCategoryFilter-BL74h1rw.js",
+    "name": "ItemsCategoryFilter",
+    "src": "HtmlFiles/ItemsCategoryFilter.html",
+    "isEntry": true,
+    "imports": [
+      "_EntryFile-Bm_2DNMk.js"
+    ],
+    "assets": [
+      "assets/favicon-DcIgDO7J.png",
+      "assets/apple-touch-icon-Ou6JeAuw.png",
+      "assets/messages-1-Bywg8v70.jpg",
+      "assets/messages-2-udbIl-5X.jpg",
+      "assets/messages-3-DCvceO-X.jpg",
+      "assets/profile-img-otNBDq-f.jpg"
+    ]
+  },
+  "HtmlFiles/ItemsShowAll.html": {
+    "file": "assets/ItemsShowAll-DO0WZT27.js",
+    "name": "ItemsShowAll",
+    "src": "HtmlFiles/ItemsShowAll.html",
+    "isEntry": true,
+    "imports": [
+      "_EntryFile-Bm_2DNMk.js"
+    ],
+    "assets": [
+      "assets/favicon-DcIgDO7J.png",
+      "assets/apple-touch-icon-Ou6JeAuw.png",
+      "assets/messages-1-Bywg8v70.jpg",
+      "assets/messages-2-udbIl-5X.jpg",
+      "assets/messages-3-DCvceO-X.jpg",
+      "assets/profile-img-otNBDq-f.jpg"
+    ]
+  },
+  "HtmlFiles/ItemsWashTypeFilter.html": {
+    "file": "assets/ItemsWashTypeFilter-DHKzvSw8.js",
+    "name": "ItemsWashTypeFilter",
+    "src": "HtmlFiles/ItemsWashTypeFilter.html",
+    "isEntry": true,
+    "imports": [
+      "_EntryFile-Bm_2DNMk.js"
+    ],
+    "assets": [
+      "assets/favicon-DcIgDO7J.png",
+      "assets/apple-touch-icon-Ou6JeAuw.png",
+      "assets/messages-1-Bywg8v70.jpg",
+      "assets/messages-2-udbIl-5X.jpg",
+      "assets/messages-3-DCvceO-X.jpg",
+      "assets/profile-img-otNBDq-f.jpg"
+    ]
+  },
+  "HtmlFiles/index.html": {
+    "file": "assets/index-_mOkfn4L.js",
+    "name": "index",
+    "src": "HtmlFiles/index.html",
+    "isEntry": true,
+    "imports": [
+      "_EntryFile-Bm_2DNMk.js"
+    ],
+    "assets": [
+      "assets/favicon-DcIgDO7J.png",
+      "assets/apple-touch-icon-Ou6JeAuw.png",
+      "assets/messages-1-Bywg8v70.jpg",
+      "assets/messages-2-udbIl-5X.jpg",
+      "assets/messages-3-DCvceO-X.jpg",
+      "assets/profile-img-otNBDq-f.jpg",
+      "assets/sample1 (1)-CLSp3hWF.png"
+    ]
+  },
+  "_EntryFile-!~{00a}~.js": {
+    "file": "assets/EntryFile-BUFKe9bL.css",
+    "src": "_EntryFile-!~{00a}~.js"
+  },
+  "_EntryFile-Bm_2DNMk.js": {
+    "file": "assets/EntryFile-Bm_2DNMk.js",
+    "name": "EntryFile",
+    "css": [
+      "assets/EntryFile-BUFKe9bL.css"
+    ]
+  },
+  "assets/static/NiceAdmin/img/apple-touch-icon.png": {
+    "file": "assets/apple-touch-icon-Ou6JeAuw.png",
+    "src": "assets/static/NiceAdmin/img/apple-touch-icon.png"
+  },
+  "assets/static/NiceAdmin/img/favicon.png": {
+    "file": "assets/favicon-DcIgDO7J.png",
+    "src": "assets/static/NiceAdmin/img/favicon.png"
+  },
+  "assets/static/NiceAdmin/img/messages-1.jpg": {
+    "file": "assets/messages-1-Bywg8v70.jpg",
+    "src": "assets/static/NiceAdmin/img/messages-1.jpg"
+  },
+  "assets/static/NiceAdmin/img/messages-2.jpg": {
+    "file": "assets/messages-2-udbIl-5X.jpg",
+    "src": "assets/static/NiceAdmin/img/messages-2.jpg"
+  },
+  "assets/static/NiceAdmin/img/messages-3.jpg": {
+    "file": "assets/messages-3-DCvceO-X.jpg",
+    "src": "assets/static/NiceAdmin/img/messages-3.jpg"
+  },
+  "assets/static/NiceAdmin/img/profile-img.jpg": {
+    "file": "assets/profile-img-otNBDq-f.jpg",
+    "src": "assets/static/NiceAdmin/img/profile-img.jpg"
+  },
+  "assets/static/NiceAdmin/img/sample1 (1).png": {
+    "file": "assets/sample1 (1)-CLSp3hWF.png",
+    "src": "assets/static/NiceAdmin/img/sample1 (1).png"
+  }
+}

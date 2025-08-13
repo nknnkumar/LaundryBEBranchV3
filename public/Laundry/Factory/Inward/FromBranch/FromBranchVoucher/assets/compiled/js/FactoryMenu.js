@@ -1,0 +1,1 @@
+import{S as r}from"./EntryFile.js";/* empty css       */let e=()=>{o()},o=()=>{let a=localStorage.getItem("FactoryName"),t=document.getElementById("FactoryNameId");t!==null&&(t.innerHTML=a)};const c=()=>{e()},n=()=>{r({inSuccessFunc:c})&&c()};n();

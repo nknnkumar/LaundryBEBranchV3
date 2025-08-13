@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>index - Mazer Admin Dashboard</title>
+    
+    <link rel="shortcut icon" href="./assets/compiled/svg/favicon.svg" type="image/x-icon">
+    <link rel="shortcut icon" href="./assets/compiled/png/favicon.png" type="image/png">
+    
+
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-table@1.22.6/dist/bootstrap-table.min.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz"
+        crossorigin="anonymous"></script>
+  <script type="module" crossorigin src="./assets/compiled/js/index.js"></script>
+  <link rel="modulepreload" crossorigin href="./assets/compiled/js/EntryFile.js">
+  <link rel="stylesheet" crossorigin href="./assets/compiled/css/EntryFile.css">
+  <link rel="stylesheet" crossorigin href="./assets/compiled/css/index.css">
+</head>
+
+<body>
+    <script src="assets/static/js/initTheme.js"></script>
+    <div id="app">
+        <div id="sidebar">
+            <div class="sidebar-wrapper active">
+    <div class="sidebar-header position-relative">
+        <div class="d-flex justify-content-between align-items-center">
+            <div class="logo">
+                <a href="index.html"><label id="FactoryNameId"></label></a></a>
+            </div>
+            <div class="theme-toggle d-flex gap-2  align-items-center mt-2">
+                <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" aria-hidden="true"
+                    role="img" class="iconify iconify--system-uicons" width="20" height="20"
+                    preserveAspectRatio="xMidYMid meet" viewBox="0 0 21 21">
+                    <g fill="none" fill-rule="evenodd" stroke="currentColor" stroke-linecap="round"
+                        stroke-linejoin="round">
+                        <path
+                            d="M10.5 14.5c2.219 0 4-1.763 4-3.982a4.003 4.003 0 0 0-4-4.018c-2.219 0-4 1.781-4 4c0 2.219 1.781 4 4 4zM4.136 4.136L5.55 5.55m9.9 9.9l1.414 1.414M1.5 10.5h2m14 0h2M4.135 16.863L5.55 15.45m9.899-9.9l1.414-1.415M10.5 19.5v-2m0-14v-2"
+                            opacity=".3"></path>
+                        <g transform="translate(-210 -1)">
+                            <path d="M220.5 2.5v2m6.5.5l-1.5 1.5"></path>
+                            <circle cx="220.5" cy="11.5" r="4"></circle>
+                            <path d="m214 5l1.5 1.5m5 14v-2m6.5-.5l-1.5-1.5M214 18l1.5-1.5m-4-5h2m14 0h2"></path>
+                        </g>
+                    </g>
+                </svg>
+                <div class="form-check form-switch fs-6">
+                    <input class="form-check-input  me-0" type="checkbox" id="toggle-dark" style="cursor: pointer">
+                    <label class="form-check-label"></label>
+                </div>
+                <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" aria-hidden="true"
+                    role="img" class="iconify iconify--mdi" width="20" height="20" preserveAspectRatio="xMidYMid meet"
+                    viewBox="0 0 24 24">
+                    <path fill="currentColor"
+                        d="m17.75 4.09l-2.53 1.94l.91 3.06l-2.63-1.81l-2.63 1.81l.91-3.06l-2.53-1.94L12.44 4l1.06-3l1.06 3l3.19.09m3.5 6.91l-1.64 1.25l.59 1.98l-1.7-1.17l-1.7 1.17l.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95l2.06.05m-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85c-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14c.4-.4.82-.76 1.27-1.08c.75-.53 1.93.36 1.85 1.19c-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82c-2.81 3.14-2.7 7.96.31 10.98c3.02 3.01 7.84 3.12 10.98.31Z">
+                    </path>
+                </svg>
+            </div>
+            <div class="sidebar-toggler  x">
+                <a href="#" class="sidebar-hide d-xl-none d-block"><i class="bi bi-x bi-middle"></i></a>
+            </div>
+        </div>
+    </div>
+    <div class="sidebar-menu">
+        <ul class="menu">
+            <li class="sidebar-title">CompletionQrCodes</li>
+            
+            <li
+                class="sidebar-item  ">
+                <a href="../CompletionVoucher/" class='sidebar-link'>
+                    <i class="bi bi-bi bi-grid"></i>
+                    <span>Dashboard</span>
+                </a>
+                
+
+            </li>
+            
+            <li
+                class="sidebar-item  has-sub">
+                <a href="#" class='sidebar-link'>
+                    <i class="bi bi-bi bi-list-ul"></i>
+                    <span>All</span>
+                </a>
+                
+                <ul class="submenu ">
+                    
+                    <li class="submenu-item  ">
+                        <a href="AllShowAll.html" class="submenu-link">ShowAll</a>
+                        
+                    </li>
+                    
+                    <li class="submenu-item  ">
+                        <a href="AllFilterShow.html" class="submenu-link">Filter Show</a>
+                        
+                    </li>
+                    
+                </ul>
+                
+
+            </li>
+            
+            <li
+                class="sidebar-item  has-sub">
+                <a href="#" class='sidebar-link'>
+                    <i class="bi bi-bi bi-hourglass-split"></i>
+                    <span>Pending</span>
+                </a>
+                
+                <ul class="submenu ">
+                    
+                    <li class="submenu-item  ">
+                        <a href="PendingShowAll.html" class="submenu-link">ShowAll</a>
+                        
+                    </li>
+                    
+                    <li class="submenu-item  ">
+                        <a href="PendingFilterShow.html" class="submenu-link">Filter Show</a>
+                        
+                    </li>
+                    
+                </ul>
+                
+
+            </li>
+            
+            <li
+                class="sidebar-item  has-sub">
+                <a href="#" class='sidebar-link'>
+                    <i class="bi bi-bi bi-check-circle"></i>
+                    <span>Scanned</span>
+                </a>
+                
+                <ul class="submenu ">
+                    
+                    <li class="submenu-item  ">
+                        <a href="ScannedShowAll.html" class="submenu-link">ShowAll</a>
+                        
+                    </li>
+                    
+                    <li class="submenu-item  ">
+                        <a href="ScannedFilterShow.html" class="submenu-link">Filter Show</a>
+                        
+                    </li>
+                    
+                </ul>
+                
+
+            </li>
+            
+        </ul>
+    </div>
+</div>
+        </div>
+        <div id="main">
+            <div class="row">
+                <div class="col d-none d-xl-block">
+                    <div class="page-heading">
+                        <div class="page-title">
+                            <div class="row"></div>
+                            <div class="col-12 ">
+                                <h5>Completion Qr Reports</h5>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col">
+                    <a href="#" class="burger-btn d-block d-xl-none">
+                        <i class="bi bi-justify fs-3"></i>
+                    </a>
+                </div>
+                <div class="col">
+                    <header class="mb-3">
+
+                        <div class="dropdown d-inline-block float-end">
+                            <button class="btn btn-transparent dropdown-toggle" type="button" id="dropdownMenuButton"
+                                data-bs-toggle="dropdown" aria-expanded="false">
+                                <img class="rounded-circle" src="./assets/compiled/jpg/7.jpg" alt="Header Avatar"
+                                    style="width: 40px; height: 40px; object-fit: cover;">
+                                <span class="d-none d-xl-inline-block ms-1" id="UserNameId">Keshavsoft</span>
+                                <i class="mdi mdi-chevron-down d-none d-xl-inline-block"></i>
+                            </button>
+
+                            <ul class="dropdown-menu dropdown-menu-end" aria-labelledby="dropdownMenuButton">
+                                <li><a class="dropdown-item" href="#">Profile</a></li>
+                                <li><a class="dropdown-item" href="#">Settings</a></li>
+                                <li>
+                                    <hr class="dropdown-divider">
+                                </li>
+                                <!-- <li><a class="dropdown-item" href="#" id="showImage">Show Image</a></li> -->
+                                <li><a class="dropdown-item"
+                                        href="../../../../../LoginUsers/HtmlFiles/loginFactory.html" id="logout">Log
+                                        Out</a></li>
+                            </ul>
+                        </div>
+                        <!-- Image to be shown/hidden -->
+                        <img id="toggleImage" src="your-image-url.jpg" alt="Image"
+                            style="display: none; width: 100px; height: auto;">
+                    </header>
+                </div>
+                
+<div class="page-content"> 
+    <section class="row">
+        <div class="col-12 col-lg-12">
+            <div class="row">
+                <div class="col-6 col-lg-3 col-md-6">
+                    <div class="card">
+                        <div class="card-body px-4 py-4-5">
+                            <div class="row">
+                                <div class="col-md-4 col-lg-12 col-xl-12 col-xxl-5 d-flex justify-content-start ">
+                                    <div class="stats-icon purple mb-2">
+                                        <img src="data:image/png;base64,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"/>
+                                    </div>
+                                </div>
+                                <div class="col-md-8 col-lg-12 col-xl-12 col-xxl-7">
+                                    <h6 class="text-muted font-semibold">All DC</h6>
+                                    <h6 class="font-extrabold mb-0">112.000</h6>
+                                </div>
+                            </div> 
+                        </div>
+                    </div>
+                </div>
+                <div class="col-6 col-lg-3 col-md-6">
+                    <div class="card"> 
+                        <div class="card-body px-4 py-4-5">
+                            <div class="row">
+                                <div class="col-md-4 col-lg-12 col-xl-12 col-xxl-5 d-flex justify-content-start ">
+                                    <div class="stats-icon blue mb-2">
+                                        <img src="data:image/png;base64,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"/>
+                                    </div>
+                                </div>
+                                <div class="col-md-8 col-lg-12 col-xl-12 col-xxl-7">
+                                    <h6 class="text-muted font-semibold">Scanned</h6>
+                                    <h6 class="font-extrabold mb-0">183.000</h6>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-6 col-lg-3 col-md-6">
+                    <div class="card">
+                        <div class="card-body px-4 py-4-5">
+                            <div class="row">
+                                <div class="col-md-4 col-lg-12 col-xl-12 col-xxl-5 d-flex justify-content-start ">
+                                    <div class="stats-icon green mb-2">
+                                        <img src="data:image/png;base64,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"/>
+                                    </div>
+                                </div>
+                                <div class="col-md-8 col-lg-12 col-xl-12 col-xxl-7">
+                                    <h6 class="text-muted font-semibold">Pending</h6>
+                                    <h6 class="font-extrabold mb-0">80.000</h6>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-6 col-lg-3 col-md-6">
+                    <div class="card">
+                        <div class="card-body px-4 py-4-5">
+                            <div class="row">
+                                <div class="col-md-4 col-lg-12 col-xl-12 col-xxl-5 d-flex justify-content-start ">
+                                    <div class="stats-icon red mb-2">
+                                        <img src="data:image/png;base64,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"/>
+                                    </div>
+                                </div>
+                                <div class="col-md-8 col-lg-12 col-xl-12 col-xxl-7">
+                                    <h6 class="text-muted font-semibold">Return</h6>
+                                    <h6 class="font-extrabold mb-0">112</h6>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="row">
+                <div class="col-12">
+                  <div id="chart-profile-visit">
+                    <img src="./assets/compiled/png/sample1.png" alt="Truck"
+                      style="object-fit:fill; height:0%; width: 55%; margin-left: 10.5rem" />
+                  </div></div>
+            </div>
+        </div>
+    </section>
+</div>
+
+                <footer>
+    <div class="footer clearfix mb-0 text-muted">
+        <div class="float-start">
+            <p>2023 &copy; Laundry</p>
+        </div>
+        <div class="float-end">
+            <p>Crafted with <span class="text-danger"><i class="bi bi-heart-fill icon-mid"></i></span>
+                by <a href="https://keshavsoft.com/">KeshavSoft</a></p>
+        </div>
+    </div>
+</footer>
+            </div>
+        </div>
+    </div>
+    <div class="modal fade" id="LoginModalId" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+        <div class="modal-dialog modal-sm">
+            <div class="modal-content">
+                <div class="modal-body">
+                    <form class="login-form">
+                        <h2 class="text-center mb-4">Login</h2>
+
+                        <div class="mb-3">
+                            <input type="text" id="UsernameId" class="form-control" placeholder="User name" autofocus>
+                        </div>
+
+                        <div class="mb-3 position-relative">
+                            <input type="password" id="PasswordId" class="form-control pe-5" placeholder="Password">
+                            <button class="btn position-absolute top-50 end-0 translate-middle-y me-1" type="button"
+                                id="togglePassword">
+                                <i class="bi bi-eye"></i>
+                            </button>
+                        </div>
+
+                        <div class="mb-3 text-center mt-3">
+                            <button type="button" id="LoginButtonId"
+                                class="btn btn-primary btn-block w-100">Login</button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="assets/static/js/components/dark.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz"
+        crossorigin="anonymous"></script>
+
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"
+        integrity="sha256-/JqT3SQfawRcv/BIHPThkBvs0OEvtFFmqPF/lYI/Cxo=" crossorigin="anonymous"></script>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap-table@1.23.5/dist/bootstrap-table.min.js"></script>
+
+    
+    <script src="assets/compiled/js/app.js"></script>
+    
+
+    
+<!-- Need: Apexcharts
+<script src="assets/extensions/apexcharts/apexcharts.min.js"></script>
+<script src="assets/static/js/pages/dashboard.js"></script> -->
+
+</body>
+
+</html>

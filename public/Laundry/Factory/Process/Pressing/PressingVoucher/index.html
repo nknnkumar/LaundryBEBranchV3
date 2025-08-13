@@ -1,0 +1,490 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>index - Mazer Admin Dashboard</title>
+    
+    <link
+      rel="shortcut icon"
+      href="./assets/compiled/svg/favicon.svg"
+      type="image/x-icon"
+    />
+    <link
+      rel="shortcut icon"
+      href="./assets/compiled/png/favicon.png"
+      type="image/png"
+    />
+    
+
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap-table@1.22.6/dist/bootstrap-table.min.css"
+    />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH"
+      crossorigin="anonymous"
+    />
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz"
+      crossorigin="anonymous"
+    ></script>
+    <script type="module" crossorigin src="./assets/compiled/js/index.js"></script>
+    <link rel="modulepreload" crossorigin href="./assets/compiled/js/EntryFile.js">
+    <link rel="stylesheet" crossorigin href="./assets/compiled/css/index.css">
+    <link rel="stylesheet" crossorigin href="./assets/compiled/css/app-dark.css">
+  </head>
+
+  <body>
+    <script src="assets/static/js/initTheme.js"></script>
+    <div id="app">
+      <div id="sidebar">
+        <div class="sidebar-wrapper active d-print-none">
+    <div class="sidebar-header position-relative">
+        <div class="d-flex justify-content-between align-items-center">
+            <div class="logo">
+                <a href="index.html"><label id="FactoryNameId"></label></a>
+            </div>
+            <div class="theme-toggle d-flex gap-2  align-items-center mt-2">
+                <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" aria-hidden="true"
+                    role="img" class="iconify iconify--system-uicons" width="20" height="20"
+                    preserveAspectRatio="xMidYMid meet" viewBox="0 0 21 21">
+                    <g fill="none" fill-rule="evenodd" stroke="currentColor" stroke-linecap="round"
+                        stroke-linejoin="round">
+                        <path
+                            d="M10.5 14.5c2.219 0 4-1.763 4-3.982a4.003 4.003 0 0 0-4-4.018c-2.219 0-4 1.781-4 4c0 2.219 1.781 4 4 4zM4.136 4.136L5.55 5.55m9.9 9.9l1.414 1.414M1.5 10.5h2m14 0h2M4.135 16.863L5.55 15.45m9.899-9.9l1.414-1.415M10.5 19.5v-2m0-14v-2"
+                            opacity=".3"></path>
+                        <g transform="translate(-210 -1)">
+                            <path d="M220.5 2.5v2m6.5.5l-1.5 1.5"></path>
+                            <circle cx="220.5" cy="11.5" r="4"></circle>
+                            <path d="m214 5l1.5 1.5m5 14v-2m6.5-.5l-1.5-1.5M214 18l1.5-1.5m-4-5h2m14 0h2"></path>
+                        </g>
+                    </g>
+                </svg>
+                <div class="form-check form-switch fs-6">
+                    <input class="form-check-input  me-0" type="checkbox" id="toggle-dark" style="cursor: pointer">
+                    <label class="form-check-label"></label>
+                </div>
+                <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" aria-hidden="true"
+                    role="img" class="iconify iconify--mdi" width="20" height="20" preserveAspectRatio="xMidYMid meet"
+                    viewBox="0 0 24 24">
+                    <path fill="currentColor"
+                        d="m17.75 4.09l-2.53 1.94l.91 3.06l-2.63-1.81l-2.63 1.81l.91-3.06l-2.53-1.94L12.44 4l1.06-3l1.06 3l3.19.09m3.5 6.91l-1.64 1.25l.59 1.98l-1.7-1.17l-1.7 1.17l.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95l2.06.05m-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85c-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14c.4-.4.82-.76 1.27-1.08c.75-.53 1.93.36 1.85 1.19c-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82c-2.81 3.14-2.7 7.96.31 10.98c3.02 3.01 7.84 3.12 10.98.31Z">
+                    </path>
+                </svg>
+            </div>
+            <div class="sidebar-toggler  x">
+                <a href="#" class="sidebar-hide d-xl-none d-block"><i class="bi bi-x bi-middle"></i></a>
+            </div>
+        </div>
+    </div>
+    <div class="sidebar-menu">
+        <ul class="menu">
+            <li class="sidebar-title">PressingVoucher</li>
+            
+            <li
+                class="sidebar-item active ">
+                <a href="index.html" class='sidebar-link'>
+                    <i class="bi bi-grid-fill"></i>
+                    <span>Dashboard</span>
+                </a>
+                
+
+            </li>
+            
+            <li
+                class="sidebar-item  has-sub">
+                <a href="#" class='sidebar-link'>
+                    <i class="bi bi-bi bi-plus-circle-fill"></i>
+                    <span>Create</span>
+                </a>
+                
+                <ul class="submenu ">
+                    
+                    <li
+                        class="submenu-item  ">
+                        <a href="createDC.html" class="submenu-link">DC</a>
+                        
+                    </li>
+                    
+                    <li
+                        class="submenu-item  ">
+                        <a href="createReturnDC.html" class="submenu-link">Return-DC</a>
+                        
+                    </li>
+                    
+                    <li
+                        class="submenu-item  ">
+                        <a href="createReWashDC.html" class="submenu-link">Rewash-DC</a>
+                        
+                    </li>
+                    
+                </ul>
+                
+
+            </li>
+            
+            <li
+                class="sidebar-item  has-sub">
+                <a href="#" class='sidebar-link'>
+                    <i class="bi bi-bi bi-table"></i>
+                    <span>VerticalShow</span>
+                </a>
+                
+                <ul class="submenu ">
+                    
+                    <li
+                        class="submenu-item  ">
+                        <a href="ShowScannedQrs.html" class="submenu-link">ScannedDCQrs</a>
+                        
+                    </li>
+                    
+                    <li
+                        class="submenu-item  ">
+                        <a href="ShowReturnDcQrs.html" class="submenu-link">ReturnDcQrs</a>
+                        
+                    </li>
+                    
+                    <li
+                        class="submenu-item  ">
+                        <a href="ShowRewashDcQrs.html" class="submenu-link">RewashDcQrs</a>
+                        
+                    </li>
+                    
+                </ul>
+                
+
+            </li>
+            
+            <li
+                class="sidebar-item  has-sub">
+                <a href="#" class='sidebar-link'>
+                    <i class="bi bi-stack"></i>
+                    <span>TodayInsert</span>
+                </a>
+                
+                <ul class="submenu ">
+                    
+                    <li
+                        class="submenu-item  ">
+                        <a href="TodayinsertToDc.html" class="submenu-link">ToDC</a>
+                        
+                    </li>
+                    
+                    <li
+                        class="submenu-item  ">
+                        <a href="TodayinsertReaturnDc.html" class="submenu-link">ToReturn-DC</a>
+                        
+                    </li>
+                    
+                    <li
+                        class="submenu-item  ">
+                        <a href="TodayinsertToRewashDC.html" class="submenu-link">ToRewash-DC</a>
+                        
+                    </li>
+                    
+                </ul>
+                
+
+            </li>
+            
+            <li
+                class="sidebar-item  has-sub">
+                <a href="#" class='sidebar-link'>
+                    <i class="bi bi-stack"></i>
+                    <span>InsertAll</span>
+                </a>
+                
+                <ul class="submenu ">
+                    
+                    <li
+                        class="submenu-item  ">
+                        <a href="insertToDC.html" class="submenu-link">ToDC</a>
+                        
+                    </li>
+                    
+                    <li
+                        class="submenu-item  ">
+                        <a href="insertToReturnDC.html" class="submenu-link">ToReturn-DC</a>
+                        
+                    </li>
+                    
+                    <li
+                        class="submenu-item  ">
+                        <a href="insertToRewashDC.html" class="submenu-link">ToRewash-DC</a>
+                        
+                    </li>
+                    
+                </ul>
+                
+
+            </li>
+            
+            <li
+                class="sidebar-item  has-sub">
+                <a href="#" class='sidebar-link'>
+                    <i class="bi bi-bi bi-receipt-cutoff"></i>
+                    <span>Status</span>
+                </a>
+                
+                <ul class="submenu ">
+                    
+                    <li
+                        class="submenu-item  ">
+                        <a href="StatusDC.html" class="submenu-link">DC</a>
+                        
+                    </li>
+                    
+                </ul>
+                
+
+            </li>
+            
+            <li
+                class="sidebar-item  ">
+                <a href="../PressingQrCodes/" class='sidebar-link'>
+                    <i class="bi bi-bi bi-qr-code"></i>
+                    <span>Qr-Reports</span>
+                </a>
+                
+
+            </li>
+            
+            <li
+                class="sidebar-item  ">
+                <a href="../../WashingVoucher/" class='sidebar-link'>
+                    <i class="bi bi-bi bi-brilliance"></i>
+                    <span>Washing</span>
+                </a>
+                
+
+            </li>
+            
+            <li
+                class="sidebar-item  ">
+                <a href="../../Completion/CompletionVoucher/" class='sidebar-link'>
+                    <i class="bi bi-bi bi-check-circle"></i>
+                    <span>Outward</span>
+                </a>
+                
+
+            </li>
+            
+        </ul>
+    </div>
+</div>
+      </div>
+      <div id="main">
+        <div class="row">
+          <div class="col d-none d-xl-block">
+            <div class="page-heading">
+              <div class="page-title">
+                <div class="row"></div>
+                <div class="col-6">
+                  <h5>Pressing</h5>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="col">
+            <a href="#" class="burger-btn d-block d-xl-none">
+              <i class="bi bi-justify fs-3"></i>
+            </a>
+          </div>
+          <div class="col">
+            <header class="mb-3">
+              <div class="dropdown d-inline-block float-end">
+                <button
+                  class="btn btn-transparent dropdown-toggle"
+                  type="button"
+                  id="dropdownMenuButton"
+                  data-bs-toggle="dropdown"
+                  aria-expanded="false"
+                >
+                  <img
+                    class="rounded-circle"
+                    src="./assets/compiled/jpg/7.jpg"
+                    alt="Header Avatar"
+                    style="width: 40px; height: 40px; object-fit: cover"
+                  />
+                  <span class="d-none d-xl-inline-block ms-1" id="UserNameId">Keshavsoft</span>
+                  <i class="mdi mdi-chevron-down d-none d-xl-inline-block"></i>
+                </button>
+
+                <ul
+                  class="dropdown-menu dropdown-menu-end"
+                  aria-labelledby="dropdownMenuButton"
+                >
+                  <li><a class="dropdown-item" href="#">Profile</a></li>
+                  <li><a class="dropdown-item" href="#">Settings</a></li>
+                  <li>
+                    <hr class="dropdown-divider" />
+                  </li>
+                  <!-- <li><a class="dropdown-item" href="#" id="showImage">Show Image</a></li> -->
+                  <li>
+                    <a class="dropdown-item" href="../../../../../LoginUsers/HtmlFiles/loginFactory.html" id="logout">Log Out</a>
+                  </li>
+                </ul>
+              </div>
+            </header>
+          </div>
+          
+<div class="page-content">
+    <section class="row">
+        <div class="col-12 col-lg-12">
+            <div class="row">
+                <div class="col-6 col-lg-3 col-md-6">
+                    <a class="text-muted font-semibold" href="../PressingVoucher/createDC.html">
+                    <div class="card">
+                        <div class="card-body px-4 py-4-5">
+                            <div class="row">
+                                <div class="col-md-4 col-lg-12 col-xl-12 col-xxl-5 d-flex justify-content-start ">
+                                    <div class="stats-icon purple mb-2">
+                                        <img src="data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAgGBgcGBQgHBwcJCQgKDBUODAsLDBkSEw8VHhsgHx4bHR0hJTApISMtJB0dKjkqLTEzNjY2ICg7Pzo0PjA1NjP/2wBDAQkJCQwLDBgODhgzIh0iMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzP/wAARCAAeACADASIAAhEBAxEB/8QAGAAAAwEBAAAAAAAAAAAAAAAABQYHBAP/xAArEAACAQMCBAQHAQAAAAAAAAABAgMEBREAEiExQVEGIjJhExQjgZGhscH/xAAYAQACAwAAAAAAAAAAAAAAAAACAwAEBf/EABsRAAIDAQEBAAAAAAAAAAAAAAECAAMREiFB/9oADAMBAAIRAxEAPwC/9NTGtrKummkurypBTTxySiQysjsxyUHqHDBQdufvprvd4naB4bY22dHGTLH5HHVeP99tJstFU1lQYamCaZKhQszAqoBHpK8QBt4EYx1BBzo0deTjDY1VYA5N9J4quoWMr8ycwGQioj3qjAHyE7VOc4H3GqKuSo3ABsccallksj2qmytK08iTjDL9ETJvDOzKTgMSi9Bz5d6RQ3BaxcFDFJzKMQf2NC1ikAb7IytzpEXPEW2grYygLfGBZtzdc6DtVCZ41UFeOTnTndrJDdijPK8ciAhSuCOPcaV6yxT2yeMtLHIjNgEZB/Gs2+twxPyWaXUrn2dErsIAy7m750ZskS1kbzvuVkfC7TjprHTeHZ50DtPGinsCT/mj1tt626Bo1kZ9zbiSMaZTW3WkeQLbFzAfZ//Z" />
+                                    </div>
+                                </div>
+                                <div class="col-md-8 col-lg-12 col-xl-12 col-xxl-7">
+                                        <h6>Create DC</h6>                                   
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </a>
+                </div>
+                <div class="col-6 col-lg-3 col-md-6">
+                    <div class="card">
+                        <div class="card-body px-4 py-4-5">
+                            <div class="row">
+                                <div class="col-md-4 col-lg-12 col-xl-12 col-xxl-5 d-flex justify-content-start ">
+                                    <div class="stats-icon blue mb-2">
+                                        <img src="data:image/png;base64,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" />
+                                    </div>
+                                </div>
+                                <div class="col-md-8 col-lg-12 col-xl-12 col-xxl-7">
+                                    <h6 class="text-muted font-semibold">Pending</h6>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-6 col-lg-3 col-md-6">
+                    <a class="text-muted font-semibold" href="../PressingVoucher/createReturnDC.html">
+                    <div class="card">
+                        <div class="card-body px-4 py-4-5">
+                            <div class="row">
+                                <div class="col-md-4 col-lg-12 col-xl-12 col-xxl-5 d-flex justify-content-start ">
+                                    <div class="stats-icon green mb-2">
+                                        <img src="data:image/png;base64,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" />
+                                    </div>
+                                </div>
+                                <div class="col-md-8 col-lg-12 col-xl-12 col-xxl-7">
+                                    <h6 class="text-muted font-semibold">Return DC</h6>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </a>
+                </div>
+                <div class="col-6 col-lg-3 col-md-6">
+                    <a class="text-muted font-semibold" href="../PressingVoucher/createReWashDC.html">
+                    <div class="card">
+                        <div class="card-body px-4 py-4-5">
+                            <div class="row">
+                                <div class="col-md-4 col-lg-12 col-xl-12 col-xxl-5 d-flex justify-content-start ">
+                                    <div class="stats-icon red mb-2">
+                                        <img src="data:image/png;base64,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" />
+                                    </div>
+                                </div>
+                                <div class="col-md-8 col-lg-12 col-xl-12 col-xxl-7">
+                                    <h6 class="text-muted font-semibold">Rewash DC</h6>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </a>
+                </div>
+            </div>
+            <div class="row">
+                <div class="col-12">
+                    <div id="chart-profile-visit">
+                        <img src="./assets/compiled/png/samplen.png" alt="Truck"
+                            style="object-fit:fill; height:0%; width: 60%; margin-left: 10.5rem" />
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    </section>
+</div>
+ <footer>
+    <div class="footer clearfix mb-0 text-muted">
+        <div class="float-start d-print-none">
+            <p>2023 &copy; Laundry</p>
+        </div>
+        <div class="float-end d-print-none">
+            <p>Crafted with <span class="text-danger"><i class="bi bi-heart-fill icon-mid"></i></span>
+                by <a href="https://keshavsoft.com/">KeshavSoft</a></p>
+        </div>
+    </div>
+</footer>
+        </div>
+      </div>
+    </div>
+    <div class="modal fade" id="LoginModalId" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+      <div class="modal-dialog modal-sm">
+        <div class="modal-content">
+          <div class="modal-body">
+            <form class="login-form">
+              <h2 class="text-center mb-4">Login</h2>
+  
+              <div class="mb-3">
+                <input type="text" id="UsernameId" class="form-control" placeholder="User name" autofocus>
+              </div>
+  
+              <div class="mb-3 position-relative">
+                <input type="password" id="PasswordId" class="form-control pe-5" placeholder="Password">
+                <button class="btn position-absolute top-50 end-0 translate-middle-y me-1" type="button"
+                  id="togglePassword">
+                  <i class="bi bi-eye"></i>
+                </button>
+              </div>
+  
+              <div class="mb-3 text-center mt-3">
+                <button type="button" id="LoginButtonId" class="btn btn-primary btn-block w-100">Login</button>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </div>
+    <script src="assets/static/js/components/dark.js"></script>
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz"
+      crossorigin="anonymous"
+    ></script>
+
+    <script
+      src="https://code.jquery.com/jquery-3.7.1.min.js"
+      integrity="sha256-/JqT3SQfawRcv/BIHPThkBvs0OEvtFFmqPF/lYI/Cxo="
+      crossorigin="anonymous"
+    ></script>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap-table@1.23.5/dist/bootstrap-table.min.js"></script>
+
+    
+    <script src="assets/compiled/js/app.js"></script>
+     
+<!-- Need: Apexcharts -->
+<!-- <script src="assets/extensions/apexcharts/apexcharts.min.js"></script>
+<script src="assets/static/js/pages/dashboard.js"></script> -->
+
+  </body>
+</html>

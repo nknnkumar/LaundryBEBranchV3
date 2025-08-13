@@ -1,0 +1,1 @@
+import"./EntryFile-Cl_WEM2j.js";let t=()=>{let e=document.getElementById("BranchNameId"),a=localStorage.getItem("BranchName");e!==null&&(e.innerHTML=a)};const c=()=>{t()},r=()=>{c(),n()},n=()=>{document.querySelector(".revenue-card").querySelector("h6").innerHTML="16"};r();

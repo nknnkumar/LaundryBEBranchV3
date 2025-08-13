@@ -1,0 +1,198 @@
+{
+  "../../node_modules/bootstrap-icons/font/fonts/bootstrap-icons.woff2": {
+    "file": "assets/compiled/fonts/bootstrap-icons.woff2",
+    "src": "../../node_modules/bootstrap-icons/font/fonts/bootstrap-icons.woff2"
+  },
+  "AllFilterShow.html": {
+    "file": "assets/compiled/js/AllFilterShow.js",
+    "name": "AllFilterShow",
+    "src": "AllFilterShow.html",
+    "isEntry": true,
+    "imports": [
+      "_EntryFile.js"
+    ],
+    "assets": [
+      "assets/compiled/svg/favicon.svg",
+      "assets/compiled/png/favicon.png"
+    ]
+  },
+  "AllShowAll.html": {
+    "file": "assets/compiled/js/AllShowAll.js",
+    "name": "AllShowAll",
+    "src": "AllShowAll.html",
+    "isEntry": true,
+    "imports": [
+      "_EntryFile.js"
+    ],
+    "assets": [
+      "assets/compiled/svg/favicon.svg",
+      "assets/compiled/png/favicon.png"
+    ]
+  },
+  "PendingFilterShow.html": {
+    "file": "assets/compiled/js/PendingFilterShow.js",
+    "name": "PendingFilterShow",
+    "src": "PendingFilterShow.html",
+    "isEntry": true,
+    "imports": [
+      "_EntryFile.js"
+    ],
+    "assets": [
+      "assets/compiled/svg/favicon.svg",
+      "assets/compiled/png/favicon.png"
+    ]
+  },
+  "PendingShowAll.html": {
+    "file": "assets/compiled/js/PendingShowAll.js",
+    "name": "PendingShowAll",
+    "src": "PendingShowAll.html",
+    "isEntry": true,
+    "imports": [
+      "_EntryFile.js"
+    ],
+    "assets": [
+      "assets/compiled/svg/favicon.svg",
+      "assets/compiled/png/favicon.png"
+    ]
+  },
+  "ScannedFilterShow.html": {
+    "file": "assets/compiled/js/ScannedFilterShow.js",
+    "name": "ScannedFilterShow",
+    "src": "ScannedFilterShow.html",
+    "isEntry": true,
+    "imports": [
+      "_EntryFile.js"
+    ],
+    "assets": [
+      "assets/compiled/svg/favicon.svg",
+      "assets/compiled/png/favicon.png"
+    ]
+  },
+  "ScannedShowAll.html": {
+    "file": "assets/compiled/js/ScannedShowAll.js",
+    "name": "ScannedShowAll",
+    "src": "ScannedShowAll.html",
+    "isEntry": true,
+    "imports": [
+      "_EntryFile.js"
+    ],
+    "assets": [
+      "assets/compiled/svg/favicon.svg",
+      "assets/compiled/png/favicon.png"
+    ]
+  },
+  "_EntryFile.js": {
+    "file": "assets/compiled/js/EntryFile.js",
+    "name": "EntryFile",
+    "css": [
+      "assets/compiled/css/EntryFile.css"
+    ],
+    "assets": [
+      "assets/compiled/fonts/bootstrap-icons.woff2",
+      "assets/compiled/fonts/nunito-latin-300-normal.woff2",
+      "assets/compiled/fonts/nunito-latin-300-normal.woff",
+      "assets/compiled/fonts/nunito-latin-400-normal.woff2",
+      "assets/compiled/fonts/nunito-latin-400-normal.woff",
+      "assets/compiled/fonts/nunito-latin-600-normal.woff2",
+      "assets/compiled/fonts/nunito-latin-600-normal.woff",
+      "assets/compiled/fonts/nunito-latin-700-normal.woff2",
+      "assets/compiled/fonts/nunito-latin-700-normal.woff",
+      "assets/compiled/fonts/nunito-latin-800-normal.woff2",
+      "assets/compiled/fonts/nunito-latin-800-normal.woff"
+    ]
+  },
+  "assets/static/fonts/Iconly---Bold.eot": {
+    "file": "assets/compiled/eot/Iconly---Bold.eot",
+    "src": "assets/static/fonts/Iconly---Bold.eot"
+  },
+  "assets/static/fonts/Iconly---Bold.svg": {
+    "file": "assets/compiled/svg/Iconly---Bold.svg",
+    "src": "assets/static/fonts/Iconly---Bold.svg"
+  },
+  "assets/static/fonts/Iconly---Bold.ttf": {
+    "file": "assets/compiled/fonts/Iconly---Bold.ttf",
+    "src": "assets/static/fonts/Iconly---Bold.ttf"
+  },
+  "assets/static/fonts/Iconly---Bold.woff": {
+    "file": "assets/compiled/fonts/Iconly---Bold.woff",
+    "src": "assets/static/fonts/Iconly---Bold.woff"
+  },
+  "assets/static/fonts/nunito-latin-300-normal.woff": {
+    "file": "assets/compiled/fonts/nunito-latin-300-normal.woff",
+    "src": "assets/static/fonts/nunito-latin-300-normal.woff"
+  },
+  "assets/static/fonts/nunito-latin-300-normal.woff2": {
+    "file": "assets/compiled/fonts/nunito-latin-300-normal.woff2",
+    "src": "assets/static/fonts/nunito-latin-300-normal.woff2"
+  },
+  "assets/static/fonts/nunito-latin-400-normal.woff": {
+    "file": "assets/compiled/fonts/nunito-latin-400-normal.woff",
+    "src": "assets/static/fonts/nunito-latin-400-normal.woff"
+  },
+  "assets/static/fonts/nunito-latin-400-normal.woff2": {
+    "file": "assets/compiled/fonts/nunito-latin-400-normal.woff2",
+    "src": "assets/static/fonts/nunito-latin-400-normal.woff2"
+  },
+  "assets/static/fonts/nunito-latin-600-normal.woff": {
+    "file": "assets/compiled/fonts/nunito-latin-600-normal.woff",
+    "src": "assets/static/fonts/nunito-latin-600-normal.woff"
+  },
+  "assets/static/fonts/nunito-latin-600-normal.woff2": {
+    "file": "assets/compiled/fonts/nunito-latin-600-normal.woff2",
+    "src": "assets/static/fonts/nunito-latin-600-normal.woff2"
+  },
+  "assets/static/fonts/nunito-latin-700-normal.woff": {
+    "file": "assets/compiled/fonts/nunito-latin-700-normal.woff",
+    "src": "assets/static/fonts/nunito-latin-700-normal.woff"
+  },
+  "assets/static/fonts/nunito-latin-700-normal.woff2": {
+    "file": "assets/compiled/fonts/nunito-latin-700-normal.woff2",
+    "src": "assets/static/fonts/nunito-latin-700-normal.woff2"
+  },
+  "assets/static/fonts/nunito-latin-800-normal.woff": {
+    "file": "assets/compiled/fonts/nunito-latin-800-normal.woff",
+    "src": "assets/static/fonts/nunito-latin-800-normal.woff"
+  },
+  "assets/static/fonts/nunito-latin-800-normal.woff2": {
+    "file": "assets/compiled/fonts/nunito-latin-800-normal.woff2",
+    "src": "assets/static/fonts/nunito-latin-800-normal.woff2"
+  },
+  "assets/static/images/faces/7.jpg": {
+    "file": "assets/compiled/jpg/7.jpg",
+    "src": "assets/static/images/faces/7.jpg"
+  },
+  "assets/static/images/logo/favicon.png": {
+    "file": "assets/compiled/png/favicon.png",
+    "src": "assets/static/images/logo/favicon.png"
+  },
+  "assets/static/images/logo/favicon.svg": {
+    "file": "assets/compiled/svg/favicon.svg",
+    "src": "assets/static/images/logo/favicon.svg"
+  },
+  "assets/static/images/samples/sample1.png": {
+    "file": "assets/compiled/png/sample1.png",
+    "src": "assets/static/images/samples/sample1.png"
+  },
+  "index.html": {
+    "file": "assets/compiled/js/index.js",
+    "name": "index",
+    "src": "index.html",
+    "isEntry": true,
+    "imports": [
+      "_EntryFile.js"
+    ],
+    "css": [
+      "assets/compiled/css/index.css"
+    ],
+    "assets": [
+      "assets/compiled/eot/Iconly---Bold.eot",
+      "assets/compiled/fonts/Iconly---Bold.ttf",
+      "assets/compiled/fonts/Iconly---Bold.woff",
+      "assets/compiled/svg/Iconly---Bold.svg",
+      "assets/compiled/svg/favicon.svg",
+      "assets/compiled/png/favicon.png",
+      "assets/compiled/jpg/7.jpg",
+      "assets/compiled/png/sample1.png"
+    ]
+  }
+}

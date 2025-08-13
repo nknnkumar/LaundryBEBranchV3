@@ -1,0 +1,442 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>index - Mazer Admin Dashboard</title>
+  
+  <link rel="shortcut icon" href="./assets/compiled/svg/favicon.svg" type="image/x-icon" />
+  <link rel="shortcut icon" href="./assets/compiled/png/favicon.png" type="image/png" />
+  
+
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-table@1.22.6/dist/bootstrap-table.min.css" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous" />
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz"
+    crossorigin="anonymous"></script>
+  <script type="module" crossorigin src="./assets/compiled/js/index.js"></script>
+  <link rel="modulepreload" crossorigin href="./assets/compiled/js/EntryFile.js">
+  <link rel="stylesheet" crossorigin href="./assets/compiled/css/index.css">
+  <link rel="stylesheet" crossorigin href="./assets/compiled/css/app-dark.css">
+</head>
+
+<body>
+  <script src="assets/static/js/initTheme.js"></script>
+  <div id="app">
+    <div id="sidebar">
+      <div class="sidebar-wrapper active">
+    <div class="sidebar-header position-relative">
+        <div class="d-flex justify-content-between align-items-center">
+            <div class="logo">
+                <a href="index.html"><label id="FactoryNameId"></label></a>
+            </div>
+            <div class="theme-toggle d-flex gap-2  align-items-center mt-2">
+                <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" aria-hidden="true"
+                    role="img" class="iconify iconify--system-uicons" width="20" height="20"
+                    preserveAspectRatio="xMidYMid meet" viewBox="0 0 21 21">
+                    <g fill="none" fill-rule="evenodd" stroke="currentColor" stroke-linecap="round"
+                        stroke-linejoin="round">
+                        <path
+                            d="M10.5 14.5c2.219 0 4-1.763 4-3.982a4.003 4.003 0 0 0-4-4.018c-2.219 0-4 1.781-4 4c0 2.219 1.781 4 4 4zM4.136 4.136L5.55 5.55m9.9 9.9l1.414 1.414M1.5 10.5h2m14 0h2M4.135 16.863L5.55 15.45m9.899-9.9l1.414-1.415M10.5 19.5v-2m0-14v-2"
+                            opacity=".3"></path>
+                        <g transform="translate(-210 -1)">
+                            <path d="M220.5 2.5v2m6.5.5l-1.5 1.5"></path>
+                            <circle cx="220.5" cy="11.5" r="4"></circle>
+                            <path d="m214 5l1.5 1.5m5 14v-2m6.5-.5l-1.5-1.5M214 18l1.5-1.5m-4-5h2m14 0h2"></path>
+                        </g>
+                    </g>
+                </svg>
+                <div class="form-check form-switch fs-6">
+                    <input class="form-check-input  me-0" type="checkbox" id="toggle-dark" style="cursor: pointer">
+                    <label class="form-check-label"></label>
+                </div>
+                <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" aria-hidden="true"
+                    role="img" class="iconify iconify--mdi" width="20" height="20" preserveAspectRatio="xMidYMid meet"
+                    viewBox="0 0 24 24">
+                    <path fill="currentColor"
+                        d="m17.75 4.09l-2.53 1.94l.91 3.06l-2.63-1.81l-2.63 1.81l.91-3.06l-2.53-1.94L12.44 4l1.06-3l1.06 3l3.19.09m3.5 6.91l-1.64 1.25l.59 1.98l-1.7-1.17l-1.7 1.17l.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95l2.06.05m-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85c-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14c.4-.4.82-.76 1.27-1.08c.75-.53 1.93.36 1.85 1.19c-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82c-2.81 3.14-2.7 7.96.31 10.98c3.02 3.01 7.84 3.12 10.98.31Z">
+                    </path>
+                </svg>
+            </div>
+            <div class="sidebar-toggler  x">
+                <a href="#" class="sidebar-hide d-xl-none d-block"><i class="bi bi-x bi-middle"></i></a>
+            </div>
+        </div>
+    </div>
+    <div class="sidebar-menu">
+        <ul class="menu">
+            <li class="sidebar-title">FromBranchVoucher</li>
+            
+            <li
+                class="sidebar-item  ">
+                <a href="FactoryMenu.html" class='sidebar-link'>
+                    <i class="bi bi-bi bi-house-door-fill"></i>
+                    <span>Factory Menu</span>
+                </a>
+                
+
+            </li>
+            
+            <li
+                class="sidebar-item active ">
+                <a href="index.html" class='sidebar-link'>
+                    <i class="bi bi-grid-fill"></i>
+                    <span>Dashboard</span>
+                </a>
+                
+
+            </li>
+            
+            <li
+                class="sidebar-item  has-sub">
+                <a href="#" class='sidebar-link'>
+                    <i class="bi bi-bi bi-file-earmark-plus"></i>
+                    <span>Create</span>
+                </a>
+                
+                <ul class="submenu ">
+                    
+                    <li
+                        class="submenu-item  ">
+                        <a href="createReturnDC.html" class="submenu-link">Return-DC</a>
+                        
+                    </li>
+                    
+                </ul>
+                
+
+            </li>
+            
+            <li
+                class="sidebar-item  has-sub">
+                <a href="#" class='sidebar-link'>
+                    <i class="bi bi-bi bi-table"></i>
+                    <span>VerticalShow</span>
+                </a>
+                
+                <ul class="submenu ">
+                    
+                    <li
+                        class="submenu-item  ">
+                        <a href="ShowDCBranchItems.html" class="submenu-link">FromBranchDCQrs</a>
+                        
+                    </li>
+                    
+                    <li
+                        class="submenu-item  ">
+                        <a href="ShowDCItems.html" class="submenu-link">ScannedDCQrs</a>
+                        
+                    </li>
+                    
+                    <li
+                        class="submenu-item  ">
+                        <a href="ShowDCPendingItems.html" class="submenu-link">PendingDCQrs</a>
+                        
+                    </li>
+                    
+                    <li
+                        class="submenu-item  ">
+                        <a href="ShowDCWiseEntryCancel.html" class="submenu-link">FromBranchReturnDCQrs</a>
+                        
+                    </li>
+                    
+                    <li
+                        class="submenu-item  ">
+                        <a href="ShowDCEntryCancel.html" class="submenu-link">ReturnDCQrs</a>
+                        
+                    </li>
+                    
+                </ul>
+                
+
+            </li>
+            
+            <li
+                class="sidebar-item  has-sub">
+                <a href="#" class='sidebar-link'>
+                    <i class="bi bi-stack"></i>
+                    <span>Insert</span>
+                </a>
+                
+                <ul class="submenu ">
+                    
+                    <li
+                        class="submenu-item  ">
+                        <a href="insertToReturnDC.html" class="submenu-link">ToReturn-DC</a>
+                        
+                    </li>
+                    
+                    <li
+                        class="submenu-item  ">
+                        <a href="insertScan.html" class="submenu-link">ToScanOnly</a>
+                        
+                    </li>
+                    
+                    <li
+                        class="submenu-item  ">
+                        <a href="insertDcAll.html" class="submenu-link">DcAll</a>
+                        
+                    </li>
+                    
+                    <li
+                        class="submenu-item  ">
+                        <a href="insertScanAsIs.html" class="submenu-link">AsIs</a>
+                        
+                    </li>
+                    
+                </ul>
+                
+
+            </li>
+            
+            <li
+                class="sidebar-item  has-sub">
+                <a href="#" class='sidebar-link'>
+                    <i class="bi bi-stack"></i>
+                    <span>Status</span>
+                </a>
+                
+                <ul class="submenu ">
+                    
+                    <li
+                        class="submenu-item  ">
+                        <a href="StatusDCBranchFilter.html" class="submenu-link">BranchFiter</a>
+                        
+                    </li>
+                    
+                </ul>
+                
+
+            </li>
+            
+            <li
+                class="sidebar-item  ">
+                <a href="../FromBranchQrCodes/" class='sidebar-link'>
+                    <i class="bi bi-bi bi-qr-code"></i>
+                    <span>Qr-Reports</span>
+                </a>
+                
+
+            </li>
+            
+        </ul>
+    </div>
+</div>
+    </div>
+    <div id="main">
+      <div class="row">
+        <div class="col d-none d-xl-block">
+          <div class="page-heading">
+            <div class="page-title">
+              <div class="row"></div>
+              <div class="col-6">
+                <h5>Factory Inward</h5>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="col">
+          <a href="#" class="burger-btn d-block d-xl-none">
+            <i class="bi bi-justify fs-3"></i>
+          </a>
+        </div>
+        <div class="col">
+          <header class="mb-3">
+            <div class="dropdown d-inline-block float-end">
+              <button class="btn btn-transparent dropdown-toggle" type="button" id="dropdownMenuButton"
+                data-bs-toggle="dropdown" aria-expanded="false">
+                <img class="rounded-circle" src="./assets/compiled/jpg/7.jpg" alt="Header Avatar"
+                  style="width: 40px; height: 40px; object-fit: cover" />
+                <span class="d-none d-xl-inline-block ms-1" id="UserNameId">Keshavsoft</span>
+                <i class="mdi mdi-chevron-down d-none d-xl-inline-block"></i>
+              </button>
+
+              <ul class="dropdown-menu dropdown-menu-end" aria-labelledby="dropdownMenuButton">
+                <li><a class="dropdown-item" href="#">Profile</a></li>
+                <li><a class="dropdown-item" href="#">Settings</a></li>
+                <li>
+                  <hr class="dropdown-divider" />
+                </li>
+                <!-- <li><a class="dropdown-item" href="#" id="showImage">Show Image</a></li> -->
+                <li>
+                  <a class="dropdown-item" href="../../../../../LoginUsers/HtmlFiles/loginFactory.html" id="logout">Log Out</a>
+                </li>
+              </ul>
+            </div>
+          </header>
+        </div>
+        
+<div class="page-content">
+  <section class="row">
+    <div class="col-12 col-lg-12">
+      <div class="row">
+        <div class="col-6 col-lg-3 col-md-6">
+          <div class="card">
+            <div class="card-body px-4 py-4-5">
+              <div class="row">
+                <div class="col-md-4 col-lg-12 col-xl-12 col-xxl-5 d-flex justify-content-start">
+                  <div class="stats-icon purple mb-2">
+                    <img src="data:image/png;base64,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" />
+                  </div>
+                </div>
+                <div class="col-md-8 col-lg-12 col-xl-12 col-xxl-7">
+                  <a class="text-muted font-semibold" href="../FromBranchVoucher/insertScan.html">
+                    <h6>Entry Scan</h6>
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="col-6 col-lg-3 col-md-6">
+          <div class="card">
+            <div class="card-body px-4 py-4-5">
+              <div class="row">
+                <div class="col-md-4 col-lg-12 col-xl-12 col-xxl-5 d-flex justify-content-start">
+                  <div class="stats-icon blue mb-2">
+                    <img src="./assets/compiled/png/scanned.png" height="50" width="50" />
+                  </div>
+                </div>
+                <div class="col-md-8 col-lg-12 col-xl-12 col-xxl-7">
+                  <a href="./createReturnDC.html" class="text-muted font-semibold">
+                    <h6 >Return DC</h6>
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="col-6 col-lg-3 col-md-6">
+          <div class="card">
+            <div class="card-body px-4 py-4-5">
+              <div class="row">
+                <div class="col-md-4 col-lg-12 col-xl-12 col-xxl-5 d-flex justify-content-start">
+                  <div class="stats-icon green mb-2">
+                    <img src="./assets/compiled/png/pendingIndex.png" height="50" width="50" />
+                  </div>
+                </div>
+                <div class="col-md-8 col-lg-12 col-xl-12 col-xxl-7">
+                  <h6 class="text-muted font-semibold">Pending DC</h6>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="col-6 col-lg-3 col-md-6">
+          <div class="card">
+            <div class="card-body px-4 py-4-5">
+              <div class="row">
+                <div class="col-md-4 col-lg-12 col-xl-12 col-xxl-5 d-flex justify-content-start">
+                  <div class="stats-icon red mb-2">
+                    <img src="./assets/compiled/png/RejectedDc.png" height="50" width="50" />
+                  </div>
+                </div>
+                <div class="col-md-8 col-lg-12 col-xl-12 col-xxl-7">
+                  <h6 class="text-muted font-semibold">Rejected DC</h6>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="row" id="table-inverse">
+        <div class="col-12">
+          <div class="card">
+            <div class="card-content">
+              <div class="card-body">
+                <form class="form form-horizontal" id="FormId" onsubmit="return false">
+                  <div class="form-body">
+                    <div class="col">
+                      <div class="col-md-4" style="font-weight: bolder; font-size:x-large;">
+                        <label for="ScanDC">Scan DC</label>
+                      </div>
+                      <div class="col-md-8 form-group input-group input-group-lg">
+                        <input type="text" id="ScanDC" class="form-control" name="ScanDC"
+                          placeholder="ScanDC" required autofocus>
+                      </div>
+                    </div>
+                  </div>
+                </form>
+
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- <div class="row">
+        <div class="col-12">
+          <div id="chart-profile-visit">
+            <img src="./assets/static/images/samples/rb_22226.png" alt="Truck" style="object-fit:cover; width:90%" />
+          </div>
+        </div>
+      </div> -->
+    </div>
+  </section>
+</div>
+ <footer>
+    <div class="footer clearfix mb-0 text-muted">
+        <div class="float-start d-print-none">
+            <p>2023 &copy; Laundry</p>
+        </div>
+        <div class="float-end d-print-none">
+            <p>Crafted with <span class="text-danger"><i class="bi bi-heart-fill icon-mid"></i></span>
+                by <a href="https://keshavsoft.com/">KeshavSoft</a></p>
+        </div>
+    </div>
+</footer>
+      </div>
+    </div>
+  </div>
+
+  <div class="modal fade" id="LoginModalId" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-sm">
+      <div class="modal-content">
+        <div class="modal-body">
+          <form class="login-form">
+            <h2 class="text-center mb-4">Login</h2>
+
+            <div class="mb-3">
+              <input type="text" id="UsernameId" class="form-control" placeholder="User name" autofocus>
+            </div>
+
+            <div class="mb-3 position-relative">
+              <input type="password" id="PasswordId" class="form-control pe-5" placeholder="Password">
+              <button class="btn position-absolute top-50 end-0 translate-middle-y me-1" type="button"
+                id="togglePassword">
+                <i class="bi bi-eye"></i>
+              </button>
+            </div>
+
+            <div class="mb-3 text-center mt-3">
+              <button type="button" id="LoginButtonId" class="btn btn-primary btn-block w-100">Login</button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="assets/static/js/components/dark.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz"
+    crossorigin="anonymous"></script>
+
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"
+    integrity="sha256-/JqT3SQfawRcv/BIHPThkBvs0OEvtFFmqPF/lYI/Cxo=" crossorigin="anonymous"></script>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap-table@1.23.5/dist/bootstrap-table.min.js"></script>
+
+  
+  <script src="assets/compiled/js/app.js"></script>
+   
+<script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+
+
+</body>
+
+</html>
