@@ -1,7 +1,7 @@
 {
-  "name": "LaundryBackEnd",
-  "version": "1.0.0",
-  "description": "Create Front end, back end and database from given schema\r <h1 align=\"center\" color=\"#0000FF\">crudBD</h1>",
+  "name": "LaundryBEBranchV3",
+  "version": "0.1.1",
+  "description": "cloned the old repo to establish jam stack",
   "main": "app.js",
   "type": "module",
   "scripts": {
